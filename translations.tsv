@@ -1,0 +1,56 @@
+en|Raise to wake|Touch to wake|Wi-Fi|Power saving on|Power saving off|ADB permission required|Read failed|Write failed|Switching Wi-Fi|Wi-Fi request denied|Wi-Fi not changed
+de|Aktivierungsgeste|Touch to Wake|WLAN|Energiesparen aktiv|Energiesparen aus|ADB-Freigabe fehlt|Lesen fehlgeschlagen|Schreiben fehlgeschlagen|WLAN wird umgeschaltet|WLAN abgelehnt|WLAN nicht umgeschaltet
+fr|Lever pour activer|Toucher pour activer|Wi-Fi|Économie d’énergie active|Économie d’énergie inactive|Autorisation ADB requise|Échec de lecture|Échec d’écriture|Changement du Wi-Fi|Wi-Fi refusé|Wi-Fi inchangé
+es|Levantar para activar|Tocar para activar|Wi-Fi|Ahorro de energía activo|Ahorro de energía inactivo|Se requiere permiso ADB|Error de lectura|Error de escritura|Cambiando Wi-Fi|Wi-Fi rechazado|Wi-Fi sin cambios
+it|Alza per attivare|Tocca per attivare|Wi-Fi|Risparmio energetico attivo|Risparmio energetico disattivo|Autorizzazione ADB richiesta|Lettura non riuscita|Scrittura non riuscita|Cambio Wi-Fi|Wi-Fi rifiutato|Wi-Fi invariato
+pt|Levantar para ativar|Tocar para ativar|Wi-Fi|Poupança de energia ativa|Poupança de energia inativa|Permissão ADB necessária|Falha de leitura|Falha de escrita|A alterar Wi-Fi|Wi-Fi recusado|Wi-Fi sem alterações
+pt-BR|Levantar para ativar|Tocar para ativar|Wi-Fi|Economia de energia ativa|Economia de energia inativa|Permissão ADB necessária|Falha na leitura|Falha na gravação|Alterando Wi-Fi|Wi-Fi negado|Wi-Fi não alterado
+nl|Optillen om te activeren|Tikken om te activeren|Wifi|Energiebesparing aan|Energiebesparing uit|ADB-toestemming vereist|Lezen mislukt|Schrijven mislukt|Wifi omschakelen|Wifi geweigerd|Wifi niet gewijzigd
+pl|Unieś, aby wybudzić|Dotknij, aby wybudzić|Wi-Fi|Oszczędzanie energii włączone|Oszczędzanie energii wyłączone|Wymagana zgoda ADB|Błąd odczytu|Błąd zapisu|Przełączanie Wi-Fi|Odmowa zmiany Wi-Fi|Wi-Fi bez zmian
+ru|Поднять для пробуждения|Коснуться для пробуждения|Wi-Fi|Энергосбережение вкл.|Энергосбережение выкл.|Нужно разрешение ADB|Ошибка чтения|Ошибка записи|Переключение Wi-Fi|Запрос Wi-Fi отклонён|Wi-Fi не изменён
+uk|Підняти для пробудження|Торкнутися для пробудження|Wi-Fi|Енергозбереження увімк.|Енергозбереження вимк.|Потрібен дозвіл ADB|Помилка читання|Помилка запису|Перемикання Wi-Fi|Запит Wi-Fi відхилено|Wi-Fi не змінено
+cs|Probudit zvednutím|Probudit dotykem|Wi-Fi|Úspora energie zapnuta|Úspora energie vypnuta|Nutné oprávnění ADB|Chyba čtení|Chyba zápisu|Přepínání Wi-Fi|Wi-Fi zamítnuto|Wi-Fi beze změny
+sk|Prebudiť zdvihnutím|Prebudiť dotykom|Wi-Fi|Úspora energie zapnutá|Úspora energie vypnutá|Vyžaduje sa povolenie ADB|Chyba čítania|Chyba zápisu|Prepínanie Wi-Fi|Wi-Fi zamietnuté|Wi-Fi nezmenené
+hu|Ébresztés emeléssel|Ébresztés érintéssel|Wi-Fi|Energiatakarékosság be|Energiatakarékosság ki|ADB-engedély szükséges|Olvasási hiba|Írási hiba|Wi-Fi átkapcsolása|Wi-Fi kérés elutasítva|Wi-Fi nem változott
+ro|Ridică pentru activare|Atinge pentru activare|Wi-Fi|Economisire energie activă|Economisire energie inactivă|Permisiune ADB necesară|Citire eșuată|Scriere eșuată|Comutare Wi-Fi|Wi-Fi refuzat|Wi-Fi neschimbat
+bg|Повдигане за събуждане|Докосване за събуждане|Wi-Fi|Енергоспестяване вкл.|Енергоспестяване изкл.|Нужно е разрешение ADB|Грешка при четене|Грешка при запис|Превключване на Wi-Fi|Wi-Fi отказан|Wi-Fi без промяна
+el|Αφύπνιση με ανύψωση|Αφύπνιση με άγγιγμα|Wi-Fi|Εξοικονόμηση ενεργή|Εξοικονόμηση ανενεργή|Απαιτείται άδεια ADB|Αποτυχία ανάγνωσης|Αποτυχία εγγραφής|Εναλλαγή Wi-Fi|Απόρριψη Wi-Fi|Wi-Fi αμετάβλητο
+tr|Kaldırarak uyandır|Dokunarak uyandır|Wi-Fi|Güç tasarrufu açık|Güç tasarrufu kapalı|ADB izni gerekli|Okuma başarısız|Yazma başarısız|Wi-Fi değiştiriliyor|Wi-Fi isteği reddedildi|Wi-Fi değişmedi
+sv|Lyft för att väcka|Tryck för att väcka|Wi-Fi|Energisparläge på|Energisparläge av|ADB-behörighet krävs|Läsning misslyckades|Skrivning misslyckades|Växlar Wi-Fi|Wi-Fi nekades|Wi-Fi oförändrat
+nb|Løft for å vekke|Trykk for å vekke|Wi-Fi|Strømsparing på|Strømsparing av|ADB-tillatelse kreves|Lesing mislyktes|Skriving mislyktes|Bytter Wi-Fi|Wi-Fi avvist|Wi-Fi uendret
+da|Løft for at vække|Tryk for at vække|Wi-Fi|Strømbesparelse til|Strømbesparelse fra|ADB-tilladelse kræves|Læsning mislykkedes|Skrivning mislykkedes|Skifter Wi-Fi|Wi-Fi afvist|Wi-Fi uændret
+fi|Herätä nostamalla|Herätä koskettamalla|Wi-Fi|Virransäästö käytössä|Virransäästö pois|ADB-lupa vaaditaan|Luku epäonnistui|Kirjoitus epäonnistui|Vaihdetaan Wi-Fiä|Wi-Fi-pyyntö hylätty|Wi-Fi ei muuttunut
+et|Ärata tõstes|Ärata puudutades|Wi-Fi|Energiasääst sees|Energiasääst väljas|Vajalik ADB-luba|Lugemine nurjus|Kirjutamine nurjus|Wi-Fi lülitamine|Wi-Fi taotlus tagasi lükatud|Wi-Fi ei muutunud
+lv|Pacelt, lai pamodinātu|Pieskarties, lai pamodinātu|Wi-Fi|Enerģijas taupīšana iesl.|Enerģijas taupīšana izsl.|Nepieciešama ADB atļauja|Lasīšanas kļūda|Rakstīšanas kļūda|Wi-Fi pārslēgšana|Wi-Fi pieprasījums noraidīts|Wi-Fi nav mainīts
+lt|Pakelkite, kad pažadintumėte|Palieskite, kad pažadintumėte|Wi-Fi|Energijos taupymas įjungtas|Energijos taupymas išjungtas|Reikia ADB leidimo|Skaitymo klaida|Rašymo klaida|Perjungiamas Wi-Fi|Wi-Fi užklausa atmesta|Wi-Fi nepakeistas
+hr|Podigni za buđenje|Dodirni za buđenje|Wi-Fi|Ušteda energije uključena|Ušteda energije isključena|Potrebna ADB dozvola|Čitanje nije uspjelo|Pisanje nije uspjelo|Prebacivanje Wi-Fi-ja|Wi-Fi zahtjev odbijen|Wi-Fi nije promijenjen
+sr|Подигни за буђење|Додирни за буђење|Wi-Fi|Уштеда енергије укључена|Уштеда енергије искључена|Потребна ADB дозвола|Грешка читања|Грешка уписа|Пребацивање Wi-Fi мреже|Wi-Fi захтев одбијен|Wi-Fi није промењен
+sl|Dvigni za prebujanje|Dotakni se za prebujanje|Wi-Fi|Varčevanje z energijo vklopljeno|Varčevanje z energijo izklopljeno|Potrebno je dovoljenje ADB|Branje ni uspelo|Pisanje ni uspelo|Preklapljanje Wi-Fi|Wi-Fi zavrnjen|Wi-Fi nespremenjen
+ar|رفع المعصم للتنشيط|اللمس للتنشيط|Wi-Fi|توفير الطاقة مفعّل|توفير الطاقة متوقف|يلزم إذن ADB|فشلت القراءة|فشلت الكتابة|جارٍ تبديل Wi-Fi|تم رفض طلب Wi-Fi|لم يتغير Wi-Fi
+he|הרמה להפעלה|נגיעה להפעלה|Wi-Fi|חיסכון בחשמל פעיל|חיסכון בחשמל כבוי|נדרשת הרשאת ADB|הקריאה נכשלה|הכתיבה נכשלה|מחליף מצב Wi-Fi|בקשת Wi-Fi נדחתה|מצב Wi-Fi לא השתנה
+fa|بالا آوردن برای روشن شدن|لمس برای روشن شدن|Wi-Fi|ذخیره نیرو روشن|ذخیره نیرو خاموش|مجوز ADB لازم است|خواندن ناموفق بود|نوشتن ناموفق بود|تغییر وضعیت Wi-Fi|درخواست Wi-Fi رد شد|Wi-Fi تغییر نکرد
+hi|उठाकर जगाएँ|छूकर जगाएँ|वाई-फ़ाई|पावर सेविंग चालू|पावर सेविंग बंद|ADB अनुमति आवश्यक|पढ़ने में विफल|लिखने में विफल|वाई-फ़ाई बदल रहा है|वाई-फ़ाई अनुरोध अस्वीकृत|वाई-फ़ाई नहीं बदला
+bn|তুলে জাগান|ছুঁয়ে জাগান|ওয়াই-ফাই|শক্তি সঞ্চয় চালু|শক্তি সঞ্চয় বন্ধ|ADB অনুমতি প্রয়োজন|পড়া ব্যর্থ|লেখা ব্যর্থ|ওয়াই-ফাই বদলানো হচ্ছে|ওয়াই-ফাই অনুরোধ প্রত্যাখ্যাত|ওয়াই-ফাই বদলায়নি
+ur|اٹھا کر جگائیں|چھو کر جگائیں|Wi-Fi|توانائی کی بچت آن|توانائی کی بچت آف|ADB کی اجازت درکار ہے|پڑھنا ناکام|لکھنا ناکام|Wi-Fi تبدیل ہو رہا ہے|Wi-Fi درخواست مسترد|Wi-Fi تبدیل نہیں ہوا
+th|ยกข้อมือเพื่อปลุก|แตะเพื่อปลุก|Wi-Fi|เปิดโหมดประหยัดพลังงาน|ปิดโหมดประหยัดพลังงาน|ต้องได้รับสิทธิ์ ADB|อ่านไม่สำเร็จ|เขียนไม่สำเร็จ|กำลังสลับ Wi-Fi|คำขอ Wi-Fi ถูกปฏิเสธ|Wi-Fi ไม่เปลี่ยนแปลง
+vi|Nâng cổ tay để bật|Chạm để bật|Wi-Fi|Đang tiết kiệm pin|Tắt tiết kiệm pin|Cần quyền ADB|Đọc thất bại|Ghi thất bại|Đang chuyển Wi-Fi|Yêu cầu Wi-Fi bị từ chối|Wi-Fi chưa thay đổi
+id|Angkat untuk aktifkan|Sentuh untuk aktifkan|Wi-Fi|Hemat daya aktif|Hemat daya nonaktif|Izin ADB diperlukan|Gagal membaca|Gagal menulis|Mengalihkan Wi-Fi|Permintaan Wi-Fi ditolak|Wi-Fi tidak berubah
+ms|Angkat untuk mengaktifkan|Sentuh untuk mengaktifkan|Wi-Fi|Penjimatan kuasa aktif|Penjimatan kuasa tidak aktif|Kebenaran ADB diperlukan|Gagal membaca|Gagal menulis|Menukar Wi-Fi|Permintaan Wi-Fi ditolak|Wi-Fi tidak berubah
+fil|Itaas para gisingin|Pindutin para gisingin|Wi-Fi|Naka-on ang pagtitipid ng baterya|Naka-off ang pagtitipid ng baterya|Kailangan ang pahintulot sa ADB|Nabigong basahin|Nabigong isulat|Pinapalitan ang Wi-Fi|Tinanggihan ang Wi-Fi|Hindi nabago ang Wi-Fi
+ko|손목 올려 켜기|터치로 켜기|Wi-Fi|절전 모드 켜짐|절전 모드 꺼짐|ADB 권한 필요|읽기 실패|쓰기 실패|Wi-Fi 전환 중|Wi-Fi 요청 거부됨|Wi-Fi 변경 안 됨
+ja|手首を上げて点灯|タッチして点灯|Wi-Fi|省電力モード オン|省電力モード オフ|ADB 権限が必要|読み取りに失敗|書き込みに失敗|Wi-Fi 切り替え中|Wi-Fi の要求が拒否されました|Wi-Fi は変更されていません
+zh|抬腕唤醒|触摸唤醒|WLAN|省电模式已开启|省电模式已关闭|需要 ADB 权限|读取失败|写入失败|正在切换 WLAN|WLAN 请求被拒绝|WLAN 未切换
+zh-Hant|抬腕喚醒|觸碰喚醒|Wi-Fi|省電模式已開啟|省電模式已關閉|需要 ADB 權限|讀取失敗|寫入失敗|正在切換 Wi-Fi|Wi-Fi 要求遭拒|Wi-Fi 未切換
+ca|Aixeca per activar|Toca per activar|Wi-Fi|Estalvi d’energia actiu|Estalvi d’energia inactiu|Cal permís ADB|Error de lectura|Error d’escriptura|Canviant Wi-Fi|Wi-Fi rebutjat|Wi-Fi sense canvis
+is|Lyfta til að vekja|Snerta til að vekja|Wi-Fi|Orkusparnaður virkur|Orkusparnaður óvirkur|ADB-heimild nauðsynleg|Lestur mistókst|Skrifun mistókst|Skiptir um Wi-Fi|Wi-Fi beiðni hafnað|Wi-Fi óbreytt
+mk|Подигни за будење|Допри за будење|Wi-Fi|Штедење енергија вклучено|Штедење енергија исклучено|Потребна е дозвола ADB|Неуспешно читање|Неуспешно запишување|Префрлување Wi-Fi|Wi-Fi барањето е одбиено|Wi-Fi не е променето
+sq|Ngrije për ta zgjuar|Preke për ta zgjuar|Wi-Fi|Kursimi i energjisë aktiv|Kursimi i energjisë joaktiv|Kërkohet leja ADB|Leximi dështoi|Shkrimi dështoi|Po ndryshohet Wi-Fi|Kërkesa Wi-Fi u refuzua|Wi-Fi nuk ndryshoi
+kk|Көтеріп ояту|Түртіп ояту|Wi-Fi|Қуат үнемдеу қосулы|Қуат үнемдеу өшірулі|ADB рұқсаты қажет|Оқу қатесі|Жазу қатесі|Wi-Fi ауыстырылуда|Wi-Fi сұрауы қабылданбады|Wi-Fi өзгермеді
+uz|Ko‘tarib uyg‘otish|Tegib uyg‘otish|Wi-Fi|Quvvat tejash yoqilgan|Quvvat tejash o‘chirilgan|ADB ruxsati kerak|O‘qish amalga oshmadi|Yozish amalga oshmadi|Wi-Fi almashtirilmoqda|Wi-Fi so‘rovi rad etildi|Wi-Fi o‘zgarmadi
+az|Qaldıraraq oyat|Toxunaraq oyat|Wi-Fi|Enerjiyə qənaət aktivdir|Enerjiyə qənaət deaktivdir|ADB icazəsi tələb olunur|Oxuma uğursuz oldu|Yazma uğursuz oldu|Wi-Fi dəyişdirilir|Wi-Fi sorğusu rədd edildi|Wi-Fi dəyişmədi
+ka|აწევით გაღვიძება|შეხებით გაღვიძება|Wi-Fi|ენერგიის დაზოგვა ჩართულია|ენერგიის დაზოგვა გამორთულია|საჭიროა ADB ნებართვა|წაკითხვა ვერ მოხერხდა|ჩაწერა ვერ მოხერხდა|Wi-Fi იცვლება|Wi-Fi მოთხოვნა უარყოფილია|Wi-Fi არ შეცვლილა
+hy|Բարձրացնելով արթնացնել|Հպումով արթնացնել|Wi-Fi|Էներգախնայումը միացված է|Էներգախնայումը անջատված է|Պահանջվում է ADB թույլտվություն|Կարդալը ձախողվեց|Գրելը ձախողվեց|Wi-Fi-ի փոխարկում|Wi-Fi հարցումը մերժվեց|Wi-Fi-ը չի փոխվել
+ta|உயர்த்தி எழுப்பவும்|தொட்டு எழுப்பவும்|வைஃபை|மின்சக்தி சேமிப்பு இயக்கம்|மின்சக்தி சேமிப்பு நிறுத்தம்|ADB அனுமதி தேவை|படிக்க முடியவில்லை|எழுத முடியவில்லை|வைஃபை மாற்றப்படுகிறது|வைஃபை கோரிக்கை மறுக்கப்பட்டது|வைஃபை மாறவில்லை
+te|ఎత్తి మేల్కొలపండి|తాకి మేల్కొలపండి|వై-ఫై|పవర్ సేవింగ్ ఆన్|పవర్ సేవింగ్ ఆఫ్|ADB అనుమతి అవసరం|చదవడం విఫలమైంది|రాయడం విఫలమైంది|వై-ఫై మారుతోంది|వై-ఫై అభ్యర్థన తిరస్కరించబడింది|వై-ఫై మారలేదు
+mr|उचलून जागे करा|स्पर्श करून जागे करा|वाय-फाय|ऊर्जा बचत सुरू|ऊर्जा बचत बंद|ADB परवानगी आवश्यक|वाचन अयशस्वी|लेखन अयशस्वी|वाय-फाय बदलत आहे|वाय-फाय विनंती नाकारली|वाय-फाय बदलले नाही
+sw|Inua ili kuwasha|Gusa ili kuwasha|Wi-Fi|Kuokoa nishati kumewashwa|Kuokoa nishati kumezimwa|Ruhusa ya ADB inahitajika|Usomaji umeshindwa|Uandishi umeshindwa|Inabadilisha Wi-Fi|Ombi la Wi-Fi limekataliwa|Wi-Fi haijabadilika
